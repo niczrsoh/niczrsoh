@@ -40,50 +40,19 @@ const nicholas = {
 ## 🎯 **What I'm Up To**
 
 <table>
-<tr>
-<td width="50%">
-
-### 🔥 **Current Projects**
-- 🌐 Building next-gen Web3 applications and blockchain private network
-- 📱 Developing cross-platform Flutter apps & Deploy into play store and app store
-- 🧠 Researching intergation of blockchain into globe CCS project & post-quantum cryptography
-- 🤝 Open to exciting collaborations!
-
-### 💡 **Learning Journey**
-- 🔗 **Blockchain**: [CryptoZombies Solidity](https://cryptozombies.io/en/lesson)
-- 📱 **Mobile**: [Advanced Flutter](https://flutter.dev/learn)  
-- ⚛️ **Quantum**: [IBM Quantum Network](https://quantum.cloud.ibm.com)
-
-</td>
-<td width="50%">
-
-### 🌟 **Let's Collaborate On**
-- 🚀 Innovative Web3 & DeFi projects
-- 📱 Cross-platform mobile applications
-- 🤖 AI-powered solutions
-- 🔬 Quantum computing research
-- 🌍 Open-source contributions
-
-### 🎯 **Looking For**
-- 💼 Remote opportunities worldwide
-- 🤝 Tech partnerships & mentorship
-- 🌟 Impactful project collaborations
-
-</td>
-</tr>
 
 <tr>
 <td colspan="2">
 
 ### 🛠️ **Self Experiences**
 - 📱 Social Media Mobile Apps (Full Stack)  
-- 👥 Community App *(Komunitiku – Live on Play Store & App Store)*
-- 🥋 Martial Arts App *(Mapped – Live on Play Store &  Mapped InsideEU - App Store)*
-- 👥 Club Website *(1000advclub - Live on website https://www.1000advclub.org/)*
+- 👥 Community App 
+- 🥋 Martial Arts App 
+- 👥 Club Website 
 - 🏢 HR Payment Management Website
 - 🏢 Corporate Websites  
 - 🏋️ Gym-specific Website  
-- 🔎 Blockchain Explorer Website *(Live on website https://bchainexplorer.azurewebsites.net/#/dashboard/analysis)*   
+- 🔎 Blockchain Explorer Website   
 - ⛓️ Blockchain Ethereum Private Network  
 - 🎓 Blockchain Decentralised Certificate Web Application  
 - 📡 Blockchain Decentralised RFID Web Application  
