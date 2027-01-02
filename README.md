@@ -67,25 +67,6 @@ const nicholas = {
 
 </div>
 
----
-
-## 📊 **GitHub Analytics**
-
-<div align="center">
-  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=niczrsoh&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true"/>
-  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=niczrsoh&layout=compact&langs_count=8&theme=tokyonight"/>
-</div>
-
-<div align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=niczrsoh&theme=tokyonight" alt="GitHub Streak" />
-</div>
-
-<div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=niczrsoh&theme=tokyo-night&hide_border=true" />
-</div>
-
----
-
 ## 🏆 **GitHub Achievements**
 <div align="center">
   <a href="https://github.com/users/niczrsoh/achievements/pull-shark"><img src="https://github.githubassets.com/images/modules/profile/achievements/pull-shark-default.png" width="100" /></a>
