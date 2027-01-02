@@ -1,7 +1,7 @@
 # 👋 Hey there, I'm Nicholas Soh Zen Ren!
 
 <div align="center">
-  <img src="https://readme-typing-svg.herokuapp.com/?font=Fira+Code&size=32&center=true&vCenter=true&width=600&height=70&color=00D9FF&duration=3000&lines=Full-Stack+Software+Engineer+🚀;Blockchain+%26+AI+Researcher+🔬;Flutter+%26+Web3+Developer+💎;Open+for+Global+Collaborations+🌍" />
+  <img src="https://readme-typing-svg.herokuapp.com/?font=Fira+Code&size=32&center=true&vCenter=true&width=600&height=70&color=00D9FF&duration=3000&lines=Full-Stack+Software+Engineer+🚀;Blockchain+%26+AI+Researcher+🔬;Flutter+%26+Web3+Developer+💎" />
 </div>
 
 <div align="center">
@@ -26,47 +26,13 @@ const nicholas = {
         databases: ["MongoDB", "PostgreSQL", "Firebase", "MySQL", "NoSQL"],
         cloud: ["Azure", "Firebase", "Hostinger"],
         research: ["LaTeX"],
-        devOps: ["CodeMagic","Azure","GitHub Actions"],
-        thirdParties: ["Agora","Stripe","ZegoCloud","Bulk360","Twilio"]
+        devOps: ["CodeMagic","Azure","GitHub Actions"]
     },
     experiences: "5 years",
     currentlyLearning: ["Quantum Algorithms", "Advanced Flutter", "DeFi Protocols"],
     funFact: "I turn ☕ into code and ideas into reality!"
 };
 ```
-
----
-
-## 🎯 **What I'm Up To**
-
-<table>
-
-<tr>
-<td colspan="2">
-
-### 🛠️ **Self Experiences**
-- 📱 Social Media Mobile Apps (Full Stack)  
-- 👥 Community App 
-- 🥋 Martial Arts App 
-- 👥 Club Website 
-- 🏢 HR Payment Management Website
-- 🏢 Corporate Websites  
-- 🏋️ Gym-specific Website  
-- 🔎 Blockchain Explorer Website   
-- ⛓️ Blockchain Ethereum Private Network  
-- 🎓 Blockchain Decentralised Certificate Web Application  
-- 📡 Blockchain Decentralised RFID Web Application  
-- 🛋️ AR Furniture E-commerce Mobile App  
-- 🤖 AI LLM API Integration  
-- 💰 e-Invoice Malaysia API Integration  
-- 💻 Desktop Applications  
-Feel free to contact me for any collaboration needed!
-</td>
-</tr>
-</table>
-
-
----
 
 ## 🛠️ **Tech Arsenal**
 
@@ -124,22 +90,6 @@ Feel free to contact me for any collaboration needed!
 <div align="center">
   <a href="https://github.com/users/niczrsoh/achievements/pull-shark"><img src="https://github.githubassets.com/images/modules/profile/achievements/pull-shark-default.png" width="100" /></a>
 </div>
----
-
-## 🤝 **Let's Connect & Collaborate!**
-
-<div align="center">
-
-### **Ready to build something amazing together?**
-
-[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:422zrsoh@gmail.com)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/soh-zen-ren-08a0391bb/)
-[![GitHub](https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white)](https://github.com/niczrsoh)
-[![Discord](https://img.shields.io/badge/Discord-7289DA?style=for-the-badge&logo=discord&logoColor=white)](#)
-
-</div>
-
----
 
 <div align="center">
 
