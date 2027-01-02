@@ -72,14 +72,6 @@ const nicholas = {
   <a href="https://github.com/users/niczrsoh/achievements/pull-shark"><img src="https://github.githubassets.com/images/modules/profile/achievements/pull-shark-default.png" width="100" /></a>
 </div>
 
-<div align="center">
-
-### **💭 "Innovation distinguishes between a leader and a follower" - Steve Jobs**
-
-**🌟 Open for opportunities • 🚀 Ready to innovate • 🤝 Let's build the future together!**
-
-</div>
-
 ---
 
 <div align="center">
